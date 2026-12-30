@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设计日选 · 2026-12-30</title>
+<style>
+:root{--ink:#191b1e;--muted:#62656c;--paper:#f8f8f5;--line:#dcdedb;--blue:#1745de;--mono:"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main,footer{width:min(1320px,91%);margin:auto}
+a{color:inherit;text-decoration:none}button,select,input{font:inherit;color:inherit;background:transparent;border:0}button,select{cursor:pointer}button{padding:0}a:hover,button:hover,select:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #7097ff;outline-offset:3px}::selection{background:#cedbff}
+header,.brand,.utility,.tools,.meta,.label,.action,.mast,.row,footer{display:flex;align-items:center}
+header,.tools,.row,footer{justify-content:space-between;gap:20px}
+header{padding:30px 0 24px;border-bottom:2px solid var(--ink)}
+.brand{gap:12px}h1{font-size:32px;line-height:1.25;margin:0;letter-spacing:-1.5px;font-weight:800}
+.mast{gap:21px}.stamp{font:12px var(--mono);letter-spacing:.04em;color:var(--muted);padding-left:20px;border-left:1px solid var(--line)}
+.utility{gap:18px;font-size:14px}select{font-weight:600;font-variant-numeric:tabular-nums;padding:6px 2px}
+.utility>a{color:var(--blue);font-weight:600}
+.tools{margin:18px 0 20px}.filters{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+.filters button{font-size:14px;padding:6px 15px;border-radius:40px;white-space:nowrap;font-weight:500}
+.filters [aria-pressed=true]{background:var(--ink);color:white}
+.search{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);padding:5px 0;border-bottom:1px solid #b8bbb9}
+input{width:180px;padding:1px 0;color:var(--ink);min-width:0}input::placeholder{color:#74797c}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 14px}
+.tile{min-width:0;display:block}.tile .photo{display:grid;place-items:center;aspect-ratio:1.5;background:white;overflow:hidden;border-radius:6px;position:relative}
+.photo img{width:100%;height:100%;position:absolute;object-fit:cover;transition:transform .32s ease}
+.tile:hover img{transform:scale(1.05)}.tile strong{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;line-height:1.4;margin-top:4px;letter-spacing:-.3px}
+.tile .label{justify-content:space-between;font-size:13px;color:var(--muted);margin-top:10px}
+.idx{font:12px var(--mono);color:var(--blue)}.note{font-size:13px;color:var(--muted);margin:19px 0 23px}
+article{padding:40px 0 46px;border-top:1px solid #c8cbc8;display:grid;grid-template-columns:minmax(0,1.09fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);scroll-margin-top:4px}
+figure{margin:0;min-width:0;align-self:start}.pictures{display:flex;background:white;align-items:center;justify-content:center;border-radius:7px;overflow:hidden;min-height:220px}
+.pictures button{flex:1;display:block;min-width:0;cursor:zoom-in;position:relative}
+.pictures img{display:block;width:100%;max-height:540px;object-fit:cover;object-position:top}
+.pictures .long{aspect-ratio:1.07;width:100%;max-height:none}
+figcaption{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-top:12px;font-size:13px;color:var(--muted)}
+figcaption button{white-space:nowrap;color:var(--blue)}
+.label b{background:var(--blue);color:white;font:600 13px var(--mono);padding:5px 7px;border-radius:4px}
+.row .label{gap:10px;color:var(--blue);font-size:14px;font-weight:650}
+.action{color:var(--blue);font-size:14px;gap:5px;white-space:nowrap;font-weight:550}
+h2{font-size:clamp(23px,2.08vw,33px);font-weight:700;line-height:1.35;letter-spacing:-.7px;margin:18px 0 11px;text-wrap:pretty}
+.meta{display:block;font-size:13px;line-height:1.6;color:var(--muted);overflow-wrap:anywhere}
+.meta a{font-weight:600;color:#35373a}.meta span{margin-right:10px}.meta span:not(:first-of-type){display:inline-block;white-space:nowrap}.meta a:after{content:" · ";color:#a3a6a6}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:14px 19px;margin:23px 0 0;line-height:1.78;font-size:15px}
+dt{font-weight:650}dd{margin:0;color:#383b41;text-align:justify;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted);padding:20px 0 40px}footer a{white-space:nowrap}
+.empty{text-align:center;color:var(--muted);padding:60px 6px}
+dialog{background:#f3f3f0;border:0;width:min(95vw,1400px);max-height:93vh;overflow:auto;border-radius:10px;padding:0}
+dialog::backdrop{background:rgba(13,18,28,.8)}
+dialog .row{padding:11px 18px;position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+dialog .row button{font-size:22px;line-height:1.2;padding:0 8px}dialog img{display:block;width:100%;background:white;object-fit:contain}
+@media(min-width:921px){figure{position:sticky;top:30px}}
+@media(max-width:920px){main,footer{width:92%}.tools{gap:12px}.filters button{padding:6px 11px}.search input{width:123px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}.tile{flex:0 0 27%;scroll-snap-align:start}article{display:flex;flex-direction:column;gap:22px}figure{width:100%}.pictures img{max-height:unset}.pictures .long{aspect-ratio:1.07}h2{font-size:26px}dl{margin-top:16px}}
+@media(max-width:660px){header{padding:19px 0 17px}.mast{display:block}.brand{gap:7px}.brand svg{width:28px;height:28px}h1{font-size:24px}.stamp{display:none}.utility{font-size:13px;gap:7px}select{max-width:146px}.tools{display:block;margin:13px 0 18px}.filters{justify-content:space-between;gap:0}.filters button{font-size:13px;padding:6px 9px}.search{margin-top:12px;border-color:var(--line);padding:5px 4px}.search input{flex:1;font-size:16px}.tile{flex-basis:46%}.tile strong{font-size:14px}.tile .label{margin-top:7px}.note{margin:11px 0 16px;font-size:12px}article{padding:25px 0 32px;gap:17px}h2{font-size:23px;margin:13px 0 8px}dl{display:block;font-size:15px}dt{margin:14px 0 3px}dd{text-align:left}.pictures{min-height:140px}figcaption{font-size:12px}.meta a{display:block}.meta a:after{content:""}}
+@media(prefers-reduced-motion:reduce){.photo img{transition:none}}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+  <div class="mast">
+    <div class="brand">
+      <svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#1745de" stroke-width="7"><path d="M20 0V40M0 20H40M6 6L34 34M6 34L34 6"/></svg>
+      <h1>设计日选</h1>
+    </div>
+    <a class="stamp" href="https://www.behance.net/for_you" target="_blank" rel="noopener">BEHANCE / FOR YOU ↗</a>
+  </div>
+  <div class="utility"><select aria-label="选择收录日期" id="date"></select><a id="library" href="../">全部往期 ↗</a></div>
+</header>
+<div class="tools">
+  <nav class="filters" aria-label="筛选分类"></nav>
+  <label class="search">
+    <svg width="16" height="16" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="m12 12 5 5"/></svg>
+    <input id="q" type="search" placeholder="搜索作品、作者或手法" aria-label="搜索作品、作者或手法">
+  </label>
+</div>
+<nav class="strip" aria-label="本期项目"></nav>
+<p class="note" aria-live="polite"></p>
+<div id="details"></div>
+</main>
+<footer><span>图像版权归原作者所有。设计分析供学习参考。</span><a href="#top">返回顶部 ↑</a></footer>
+<dialog aria-labelledby="viewTitle"><div class="row"><span id="viewTitle"></span><button aria-label="关闭预览">×</button></div><div id="viewer"></div></dialog>
+<script id="reports" type="application/json">[{"date":"2026-12-30","cases":[{"category":"产品","title":"Spot the Clue | Board Game","author":"Sanvi Kakkar","published":"2026-12-23","url":"https://www.behance.net/gallery/260342183/Spot-the-Clue-Board-Game","highlight":"画框留在墙上，花瓶站到桌面上，孩子一眼就有了伸手的目标。","why":"这套面向 7 至 9 岁儿童的观察桌游，把射灯、名画和围栏画在折角背景上，靠这些细节交代展厅。花瓶和雕像则做成带浅色宽边的立牌。两层用了同一套画风，只有能拿起的物件露出独立轮廓，孩子可以沿着边缘捏住它。","method":"先把场景清单分成「认出地点需要的」和「玩家要移动的」两组。前者印进背景，后者用厚纸剪出轮廓、加折脚。把纸样摆到孩子视线的高度，检查两件事，拿起花瓶时会不会碰倒旁边的立牌，放回后会不会挡住墙上的线索。","scene":"适合博物馆亲子探索包。可以先用一张展厅折页和三件可移动展品，试做一轮找变化的活动。","images":["28922006677dc1bc9a3cdd08.webp"],"caption":"看手指捏住的瓶口，再看后方的画框与围栏。同一间展厅里，物件的厚度提示了怎么动手。"},{"category":"品牌","title":"Frisky Duck | Brand Identity","author":"Heba Magdy","published":"2026-12-26","url":"https://www.behance.net/gallery/260476379/Frisky-Duck-Brand-Identity","highlight":"提袋上只露一张墨镜鸭的脸，杯子上才看见它忙着端咖啡。","why":"蓝色杯托正面留给放大的黄色鸭头，鸭嘴还伸出了纸板边缘。下面两只杯子却印着不同的全身动作。墨镜上斜着的两道反光，在大小两个版本里都很清楚。远看可以先认脸，拿出饮品后又能读到角色的小故事。","method":"先给角色画一张能缩到头像大小的脸，锁定两三个辨识特征。再从店里的动作挑出端盘、倒咖啡、坐下喝一杯，分别画全身姿态。最后把杯子装回提袋，检查被遮住一半时，外包装与杯身还能否各自传达完整信息。","scene":"适合咖啡店外带包装，也适合把同一个品牌角色分别用在外卖头像、等餐提示和取餐贴纸上。","images":["d93e9f4ef05b3061de0bb01b.webp"],"caption":"比较杯托右边探出的鸭头和两只杯子上的小鸭。面积变化很大，墨镜的轮廓和反光仍然一致。"},{"category":"视觉","title":"Oktoberfest poster","author":"carly berry","published":"2026-12-28","url":"https://www.behance.net/gallery/260562717/Oktoberfest-poster","highlight":"把啤酒花编进边框，把最干净的一块底色留给节名。","why":"海报几乎画满了，深蓝的 LARKTOBERFEST 仍独占一条浅色横幅。横幅下沿的弧线贴着狗头像的圆框，再往下就是日期。绿藤沿外框攀爬，餐车、游戏等小字排进橙色边栏。远看沿中轴读节名和日期，凑近才看到活动细目。","method":"先只用黑白排好节名、主角、日期，缩到手机列表大小，确保节名和日期都能读。再沿主角的外轮廓调整标题底边，把场地和节目拆到两侧。最后才给边框添纹样，别让藤蔓穿过主标题的字隙。","scene":"适合活动多、信息密的市集或音乐节海报。要兼做社交平台方形封面时，先试裁中轴，确认活动名称和时间都留得住。","images":["9403e06e61cf1284ca421467.webp"],"caption":"从浅色弧形横幅往下，依次找狗头像和 SEPTEMBER 26。再去右侧橙色竖栏找餐车和游戏。"},{"category":"动效","title":"Spark Happens - Citra Pariwara 39","author":"Dentsu Creative Indonesia · Valentino Matthew、Rouzell Waworuntu Saad 等","published":"2026-12-23","url":"https://www.behance.net/gallery/260314285/Spark-Happens-Citra-Pariwara-39","highlight":"左边四枚星芒保持原位，右边每 0.6 秒切一次，让颜色看起来有了温度。","why":"右栏从黑底、青色星芒和橙色外缘，切到红底的青白星芒，再切到青底的橙粉色群星。每次都能看到熟悉的尖角，发光的区域却从边缘移向中心。左栏一直提供对照，观众能看出同一组图形怎样从颗粒质感变成灼亮的火花。","method":"先画四个轮廓差异明显的星形，选一组固定排在左侧。右侧做七张色稿，逐张改变裁切位置和最亮的色带。按每张 0.6 秒直接切换，先看 4.2 秒的一轮，再连播两轮，检查末张切回首张时节拍是否一致。","scene":"适合创意节开场、舞台侧屏或动态识别规范里的对照演示。若要同时显示议程，把文字放在稳定的一侧，避免跟着色块换底。","images":["72f956cb23090e7da8489f6d.webp"],"caption":"盯住右侧最亮的一圈看。七幅构图按固定节拍切换，两轮共 8.4 秒，左侧四枚星芒始终可供对照。"},{"category":"交互体验","title":"Лавка Мурлыки — Mobile Alchemy Game","author":"Татьяна Павлычева","published":"2026-12-22","url":"https://www.behance.net/gallery/260321601/lavka-murlyki-Mobile-Alchemy-Game","highlight":"把配方和备料进度摊在同一本书里，左页读做法，右页找缺口。","why":"左页用成品药瓶和分步文字说明制作顺序。右页把原料画在书脊旁，外侧窄页给每项材料配一条进度，底部放升级按钮。玩家对照配方时，能同时看到哪一项还差得多。这里核对的是界面设计稿，按钮响应与实际操作手感尚未验证。","method":"画一张左右对照表，把固定步骤放左边，把随操作变化的材料数量和下一步放右边。做三版原型，分别模拟差一项、全部备齐和已升级，请体验者指出缺什么、接下来能做什么。竖屏空间不足时，优先保留缺项与操作入口。","scene":"适合合成游戏的制作页，也可用于音乐发布前的检查页。左边列发行要求，右边分别显示音频、封面和版权资料的就绪状态。","images":["64c70f42735ae175c83f7732.webp"],"caption":"看书脊两边的信息分工。左侧是药水配方，右侧最外一列是四条进度和升级入口。"}],"note":"本期精选 5 个案例。点击封面查看拆解，点击配图查看大图。"}]</script>
+<script>
+const reports=JSON.parse(document.querySelector('#reports').textContent)
+const base='../media/', daily=base.startsWith('../')
+const $=s=>document.querySelector(s), categories=['产品','品牌','视觉','动效','交互体验']
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const selected=$('#date'), field=$('#q'), dialog=$('dialog')
+const id=c=>c.url.split('/')[4], file=s=>base+encodeURIComponent(s)
+const num=n=>String(n+1).padStart(2,'0')
+const all=reports.flatMap(d=>d.cases.map(c=>({...c,day:d.date})))
+let category='全部'
+$('#library').hidden=!daily
+selected.innerHTML=reports.map(d=>'<option value="'+d.date+'">'+d.date.replaceAll('-','.')+' · '+d.cases.length+' 例</option>').join('')+(daily?'':'<option value="all">全部日期 · '+all.length+' 例</option>')
+if(daily){
+ const stamp=document.createElement('span')
+ stamp.textContent=selected.options[0].textContent
+ selected.replaceWith(stamp)
+}
+const anchor=all.find(c=>'#p'+id(c)===location.hash)
+if(anchor)selected.value=anchor.day
+$('.filters').innerHTML=['全部',...categories].map(c=>'<button type="button">'+c+'</button>').join('')
+$('.filters').onclick=e=>{if(e.target.tagName==='BUTTON'){category=e.target.textContent;reset()}}
+function reset(){
+  if(location.hash)history.replaceState(null,'',location.href.split('#')[0])
+  render()
+}
+function tile(c,i){
+  const thumb=c.cover||c.images?.[0]
+  return '<a class="tile" href="#p'+id(c)+'"><div class="photo">'+(thumb?'<img loading="lazy" src="'+file(thumb)+'" alt="">':esc(c.category))+'</div><div class="label">'+c.category+'<span class="idx">'+num(i)+'</span></div><strong title="'+esc(c.title)+'">'+esc(c.title.split(' — ')[0])+'</strong></a>'
+}
+function media(c){
+  const images=c.images?.length?c.images:(c.cover?[c.cover]:[])
+  if(!images.length)return '<figure><a class="pictures" target="_blank" rel="noopener" href="'+esc(c.url)+'">在 Behance 查看作品 ↗</a></figure>'
+  return '<figure><div class="pictures">'+images.map((name,j)=>'<button data-view="'+id(c)+'" aria-label="放大 '+esc(c.title)+' 配图 '+(j+1)+'"><img loading="lazy" width="600" src="'+file(name)+'" alt="'+esc(c.title)+' · '+(j+1)+'"></button>').join('')+'</div><figcaption><span>'+esc(c.caption||'')+'</span><button data-view="'+id(c)+'">查看大图 ⤢</button></figcaption></figure>'
+}
+function article(c,i){
+ const source='href="'+esc(c.url)+'" target="_blank" rel="noopener"'
+ return '<article id="p'+id(c)+'">'+media(c)+'<section><div class="row"><div class="label"><b>'+num(i)+'</b>'+c.category+'</div><a class="action" '+source+'>查看原作 ↗</a></div><h2 aria-label="一句话亮点 · '+esc(c.highlight)+'">'+esc(c.highlight)+'</h2><div class="meta"><a '+source+'>'+esc(c.title)+'</a><span>'+esc(c.author)+'</span><span>'+(c.published?'发布于 '+c.published:'原发布日期未标明')+'</span>'+(selected.value==='all'?'<span>收录于 '+c.day+'</span>':'')+'</div><dl>'+[['为什么好',c.why],['可复用手法',c.method],['适用场景',c.scene]].map(([label,body])=>'<dt>'+label+'</dt><dd>'+esc(body)+'</dd>').join('')+'</dl></section></article>'
+}
+let limit=20
+function render(){
+ document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===category))
+ const term=field.value.trim().toLocaleLowerCase(), day=reports.find(d=>d.date===selected.value)
+ const source=all.filter(c=>!day||day.date===c.day)
+ const found=source.filter(c=>(category==='全部'||c.category===category)&&(!term||[c.title,c.author,c.category,c.highlight,c.why,c.method,c.scene].join(' ').toLocaleLowerCase().includes(term)))
+ document.title='设计日选 · '+(day?day.date:'全部案例')+' · Behance'
+ const shown=found.slice(0,limit)
+ $('.strip').innerHTML=shown.map(tile).join('')
+ $('.strip').scrollLeft=0
+ const missing=categories.filter(cat=>!source.some(c=>c.category===cat))
+ $('.note').textContent=day&&!term&&category==='全部'?[(day.note||''),missing.length&&source.length?'本期暂无'+missing.join('、')+'类入选。':''].filter(Boolean).join(' '):'共找到 '+found.length+' 个案例'+(limit<found.length?'，已显示前 '+limit+' 个。':'。')
+ $('#details').innerHTML=shown.map(article).join('')||'<div class="empty">'+(source.length?'没有匹配案例，请尝试其他分类或关键词。':'本期暂无新增案例。')+'</div>'
+ if(found.length>limit)$('#details').insertAdjacentHTML('beforeend','<div class="empty"><button id="more">再看 '+Math.min(20,found.length-limit)+' 个案例 ↓</button></div>')
+}
+selected.onchange=field.oninput=()=>{limit=20;reset()}
+$('#details').addEventListener('load',e=>{const im=e.target;if(im.tagName==='IMG'&&im.naturalHeight>im.naturalWidth*1.4)im.classList.add('long')},true)
+$('#details').onclick=e=>{
+ if(e.target.id==='more'){const previous=limit;limit+=20;render();document.querySelectorAll('article')[previous]?.scrollIntoView();return}
+ const key=e.target.closest('[data-view]')?.dataset.view
+ if(!key)return
+ const c=all.find(item=>id(item)===key)
+ $('#viewTitle').textContent=c.title
+ $('#viewer').innerHTML=(c.images?.length?c.images:[c.cover]).map(n=>'<img alt="'+esc(c.title)+'" src="'+file(n)+'">').join('')
+ dialog.showModal();dialog.scrollTop=0
+}
+$('dialog button').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+dialog.onclose=()=>$('#viewer').replaceChildren()
+render()
+if(anchor)requestAnimationFrame(()=>$('#p'+id(anchor))?.scrollIntoView())
+</script>
+</body>
+</html>
