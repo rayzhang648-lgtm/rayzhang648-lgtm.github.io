@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设计日选 · 2026-12-31</title>
+<style>
+:root{--ink:#191b1e;--muted:#62656c;--paper:#f8f8f5;--line:#dcdedb;--blue:#1745de;--mono:"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main,footer{width:min(1320px,91%);margin:auto}
+a{color:inherit;text-decoration:none}button,select,input{font:inherit;color:inherit;background:transparent;border:0}button,select{cursor:pointer}button{padding:0}a:hover,button:hover,select:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #7097ff;outline-offset:3px}::selection{background:#cedbff}
+header,.brand,.utility,.tools,.meta,.label,.action,.mast,.row,footer{display:flex;align-items:center}
+header,.tools,.row,footer{justify-content:space-between;gap:20px}
+header{padding:30px 0 24px;border-bottom:2px solid var(--ink)}
+.brand{gap:12px}h1{font-size:32px;line-height:1.25;margin:0;letter-spacing:-1.5px;font-weight:800}
+.mast{gap:21px}.stamp{font:12px var(--mono);letter-spacing:.04em;color:var(--muted);padding-left:20px;border-left:1px solid var(--line)}
+.utility{gap:18px;font-size:14px}select{font-weight:600;font-variant-numeric:tabular-nums;padding:6px 2px}
+.utility>a{color:var(--blue);font-weight:600}
+.tools{margin:18px 0 20px}.filters{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+.filters button{font-size:14px;padding:6px 15px;border-radius:40px;white-space:nowrap;font-weight:500}
+.filters [aria-pressed=true]{background:var(--ink);color:white}
+.search{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);padding:5px 0;border-bottom:1px solid #b8bbb9}
+input{width:180px;padding:1px 0;color:var(--ink);min-width:0}input::placeholder{color:#74797c}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 14px}
+.tile{min-width:0;display:block}.tile .photo{display:grid;place-items:center;aspect-ratio:1.5;background:white;overflow:hidden;border-radius:6px;position:relative}
+.photo img{width:100%;height:100%;position:absolute;object-fit:cover;transition:transform .32s ease}
+.tile:hover img{transform:scale(1.05)}.tile strong{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;line-height:1.4;margin-top:4px;letter-spacing:-.3px}
+.tile .label{justify-content:space-between;font-size:13px;color:var(--muted);margin-top:10px}
+.idx{font:12px var(--mono);color:var(--blue)}.note{font-size:13px;color:var(--muted);margin:19px 0 23px}
+article{padding:40px 0 46px;border-top:1px solid #c8cbc8;display:grid;grid-template-columns:minmax(0,1.09fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);scroll-margin-top:4px}
+figure{margin:0;min-width:0;align-self:start}.pictures{display:flex;background:white;align-items:center;justify-content:center;border-radius:7px;overflow:hidden;min-height:220px}
+.pictures button{flex:1;display:block;min-width:0;cursor:zoom-in;position:relative}
+.pictures img{display:block;width:100%;max-height:540px;object-fit:cover;object-position:top}
+.pictures .long{aspect-ratio:1.07;width:100%;max-height:none}
+figcaption{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-top:12px;font-size:13px;color:var(--muted)}
+figcaption button{white-space:nowrap;color:var(--blue)}
+.label b{background:var(--blue);color:white;font:600 13px var(--mono);padding:5px 7px;border-radius:4px}
+.row .label{gap:10px;color:var(--blue);font-size:14px;font-weight:650}
+.action{color:var(--blue);font-size:14px;gap:5px;white-space:nowrap;font-weight:550}
+h2{font-size:clamp(23px,2.08vw,33px);font-weight:700;line-height:1.35;letter-spacing:-.7px;margin:18px 0 11px;text-wrap:pretty}
+.meta{display:block;font-size:13px;line-height:1.6;color:var(--muted);overflow-wrap:anywhere}
+.meta a{font-weight:600;color:#35373a}.meta span{margin-right:10px}.meta span:not(:first-of-type){display:inline-block;white-space:nowrap}.meta a:after{content:" · ";color:#a3a6a6}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:14px 19px;margin:23px 0 0;line-height:1.78;font-size:15px}
+dt{font-weight:650}dd{margin:0;color:#383b41;text-align:justify;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted);padding:20px 0 40px}footer a{white-space:nowrap}
+.empty{text-align:center;color:var(--muted);padding:60px 6px}
+dialog{background:#f3f3f0;border:0;width:min(95vw,1400px);max-height:93vh;overflow:auto;border-radius:10px;padding:0}
+dialog::backdrop{background:rgba(13,18,28,.8)}
+dialog .row{padding:11px 18px;position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+dialog .row button{font-size:22px;line-height:1.2;padding:0 8px}dialog img{display:block;width:100%;background:white;object-fit:contain}
+@media(min-width:921px){figure{position:sticky;top:30px}}
+@media(max-width:920px){main,footer{width:92%}.tools{gap:12px}.filters button{padding:6px 11px}.search input{width:123px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}.tile{flex:0 0 27%;scroll-snap-align:start}article{display:flex;flex-direction:column;gap:22px}figure{width:100%}.pictures img{max-height:unset}.pictures .long{aspect-ratio:1.07}h2{font-size:26px}dl{margin-top:16px}}
+@media(max-width:660px){header{padding:19px 0 17px}.mast{display:block}.brand{gap:7px}.brand svg{width:28px;height:28px}h1{font-size:24px}.stamp{display:none}.utility{font-size:13px;gap:7px}select{max-width:146px}.tools{display:block;margin:13px 0 18px}.filters{justify-content:space-between;gap:0}.filters button{font-size:13px;padding:6px 9px}.search{margin-top:12px;border-color:var(--line);padding:5px 4px}.search input{flex:1;font-size:16px}.tile{flex-basis:46%}.tile strong{font-size:14px}.tile .label{margin-top:7px}.note{margin:11px 0 16px;font-size:12px}article{padding:25px 0 32px;gap:17px}h2{font-size:23px;margin:13px 0 8px}dl{display:block;font-size:15px}dt{margin:14px 0 3px}dd{text-align:left}.pictures{min-height:140px}figcaption{font-size:12px}.meta a{display:block}.meta a:after{content:""}}
+@media(prefers-reduced-motion:reduce){.photo img{transition:none}}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+  <div class="mast">
+    <div class="brand">
+      <svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#1745de" stroke-width="7"><path d="M20 0V40M0 20H40M6 6L34 34M6 34L34 6"/></svg>
+      <h1>设计日选</h1>
+    </div>
+    <a class="stamp" href="https://www.behance.net/for_you" target="_blank" rel="noopener">BEHANCE / FOR YOU ↗</a>
+  </div>
+  <div class="utility"><select aria-label="选择收录日期" id="date"></select><a id="library" href="../">全部往期 ↗</a></div>
+</header>
+<div class="tools">
+  <nav class="filters" aria-label="筛选分类"></nav>
+  <label class="search">
+    <svg width="16" height="16" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="m12 12 5 5"/></svg>
+    <input id="q" type="search" placeholder="搜索作品、作者或手法" aria-label="搜索作品、作者或手法">
+  </label>
+</div>
+<nav class="strip" aria-label="本期项目"></nav>
+<p class="note" aria-live="polite"></p>
+<div id="details"></div>
+</main>
+<footer><span>图像版权归原作者所有。设计分析供学习参考。</span><a href="#top">返回顶部 ↑</a></footer>
+<dialog aria-labelledby="viewTitle"><div class="row"><span id="viewTitle"></span><button aria-label="关闭预览">×</button></div><div id="viewer"></div></dialog>
+<script id="reports" type="application/json">[{"date":"2026-12-31","cases":[{"category":"产品","title":"DÖFFEAU — Millinery inspired Hatbox","author":"OHG Packaging \u0026 Branding Agency","published":"2026-12-24","url":"https://www.behance.net/gallery/260386825/DOEFFEAU-Millinery-inspired-Hatbox","highlight":"给盒子摘下礼帽，里面的蛋糕又给这张脸戴回了一顶。","why":"圆筒下半截印着一张留胡子的脸，盒盖的缎带正好压在额头上。打开后，红色蛋糕沿用了帽盖上窄下宽的轮廓，连垂下的流苏都有对应。脸一直留在原处，所以拿走盒盖的一刻，顾客能直接对上外包装和里面的甜点。","method":"先并排画出合盖、掀起、取下三幅侧视图。把人脸留在固定的底座上，让盖子和内容物共用一条外轮廓。打样时用等高的模型试开，检查手指能否捏住盖沿、抽离时会不会擦到装饰。","scene":"适合需要当面揭晓内容的生日蛋糕和节日礼盒。作品展示了开盒构想，食品防护与运输稳定性还要用实物验证。","images":["5d1617c5fbc4843b9a531d86.webp","faebc3e421da83a7794104cb.webp"],"caption":"对照额头上方的红帽。右图中印着 FEZ 的外盖已放到一旁，切口露出了蛋糕夹层。"},{"category":"品牌","title":"Maloio","author":"vinco studio","published":"2026-12-29","url":"https://www.behance.net/gallery/260641277/Maloio","highlight":"橄榄油瓶上的一个 o 先歪了歪，转过瓶身才看见撑着头休息的人。","why":"作者把三兄弟小时候爱偷闲的家族故事藏在字标里。第一个 o 斜靠在直立的字母之间，旁边几乎没有其他装饰。另一面的人物托腮屈膝，瓶颈的窄纸条还写着「FEITO COM CALMA」。字形、姿态和那句「慢慢做成」互相解释，读完故事再看字标就能想起这个人。","method":"从品牌故事里挑一个能演出来的动作，先画人物速写，再把动作缩到一个字母上。保留其余字母的正常姿态作为参照。把字标缩到货架缩略图大小，确认名字依然可读，再把故事放到转动瓶身后才看得到的位置。","scene":"适合小批量食品、酒类或手作品牌。尤其适合有真实家庭故事、正面标签又放不下长文的包装。","images":["5c0e318372a40f2973a379c7.webp","c6881a1f74dfde844db2b138.webp"],"caption":"先看 maloio 中紧挨着 l 的那个 o，再看另一面人物的头和手臂。"},{"category":"品牌","title":"Ambivalence Records – Brand Concept \u0026 Visual Identity","author":"Sara Krstivojevic","published":"2026-12-23","url":"https://www.behance.net/gallery/259488263/Ambivalence-Records-Brand-Concept-Visual-Identity","highlight":"同一串高低交错的方块，放在唱片上能让开轴孔，缩进头像也认得出来。","why":"概念稿里，厂牌名称沿唱片中标绕成一圈，中间的方块刚好在轴孔旁一上一下错开。换到社交主页，圆周文字交给头像下的账号名，白底方框里只保留黑色阶梯。两种尺寸共用同一个轮廓，各自把文字放在最有空间的地方。","method":"同时画一个带孔圆盘和一个小方框，先把轴孔、头像裁切边界标出来。用同一组矩形拼出黑白图标，分别在两种边界里试放。最后在手机上缩到列表尺寸，检查相邻方块是否糊成一条横线。","scene":"适合独立音乐厂牌、播客或音乐人发行套件，可同时测试实体唱片中标、流媒体头像和演出角标。","images":["09f493b90c1ffdcb54462c08.webp"],"caption":"比较左边唱片中心和右边账号头像。留意方块的高低关系，以及厂牌名称分别放在哪里。"},{"category":"视觉","title":"Horror Fest Identity","author":"RGBY Creative Agency、Igor Petrov、Vadim Nezhelskii 等","published":"2026-12-29","url":"https://www.behance.net/gallery/260370085/Horror-Fest-Identity","highlight":"把节名里的两个圆字母撑成眼窝，一行字就长出了一张面具。","why":"俄文「ХОРРОР」里的两个 О 被放大，夹在中间的 РР 贴近鼻梁，下方的「ФЕСТ」沿中轴向下排。观众远看先认出一张脸，靠近才会读到节名。六张海报从暗紫、荧光绿换到粉蓝和橙红，两个眼窝的距离始终是辨认系列的线索。","method":"把活动名排成黑白字样，圈出能配成一对的字形，先用这两个字确定图像的比例，再安排余下文字。试做三张明暗相反的海报，缩小看轮廓，放大看字序。另留一处常规字排的节名，方便读者查找。","scene":"适合多年连续举办的影展、主题演出或音乐节。每届可换材质和色调，沿用同一副面孔。","images":["e15ee2fd857ee69ae66f0da1.webp"],"caption":"点开长图，比较底部六张海报。尤其看粉蓝版和橙红版，眼窝之间的小字最容易辨认。"},{"category":"动效","title":"ReachOut","author":"Jumbla Studios","published":"2026-12-14","url":"https://www.behance.net/gallery/255448605/ReachOut","highlight":"一笔画出心形，等人看清，再让线尾沿着笔尖走过的路收走它。","why":"紫线从右下方进入，在心形顶部绕出一个小环，交叉后从左下方离开。画完只用约 0.6 秒，完整图形却停了 1.4 秒。消失时先退掉右下方的起笔段，最后留下左下方的弧线。视线一直跟着同一个方向走，停顿则给了观众认出心形的时间。","method":"用一条开放路径画完图形，两端都延伸到画面外。给路径的终点打关键帧，用 0.6 秒从头走到尾。保持 1.4 秒，再让起点沿同一路径用 0.6 秒追上终点。接起来看两轮，检查交叉点有没有突然断开。","scene":"适合公益短片的段落衔接、片尾署名或一条消息送出后的短反馈。若用作操作确认，应把成功文字保留在线条消失之后。","images":["439236ce8e3263b5692e95de.webp"],"caption":"盯着右下角看第二遍。它最先出现，也最先消失。原作这段循环共 3.28 秒。"},{"category":"交互体验","title":"Mobile Game UX/UI_Open World Fantasy Game","author":"JH K","published":"2026-02-16","url":"https://www.behance.net/gallery/242159983/Mobile-Game-UXUI_Open-World-Fantasy-Game","highlight":"从骑行到战斗，右下角换了一套工具，地图和队友仍在熟悉的位置。","why":"对照两张界面稿，左上小地图、左下圆形方向指示和右侧队伍头像都留在原位。右下的大圆按钮从「召唤兽」文字换成交叉的剑，周围增加了技能小按钮。伤害数字则贴着敌人出现。玩家可以沿用寻找方向和队友的习惯，把注意力放到当下需要做的动作上。","method":"把两种模式的截图半透明叠放，先对齐地图、移动区和队友栏，再检查右手主按钮的中心是否重合。把次要技能沿主按钮外缘排开。用可点击原型测试切换后的第一次点击，尤其留意玩家是否还在按上一模式的按钮。","scene":"适用于探索与战斗共存的手游，也能借鉴到拍摄和剪辑共用一个工作区的创作工具。骑行稿中可见 X、C 等按键提示，这里只比较布局，未实测模式切换或触控表现。","images":["ce5473fb524d9e638f3140b6.webp","8daa7af7e0a74919cad77c18.webp"],"caption":"点开两张图，先比较右下角主按钮四周多了什么，再看左上地图与左下方向控件的位置。"}],"note":"本期精选 6 个案例。点击封面查看拆解，点击配图查看大图。"}]</script>
+<script>
+const reports=JSON.parse(document.querySelector('#reports').textContent)
+const base='../media/', daily=base.startsWith('../')
+const $=s=>document.querySelector(s), categories=['产品','品牌','视觉','动效','交互体验']
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const selected=$('#date'), field=$('#q'), dialog=$('dialog')
+const id=c=>c.url.split('/')[4], file=s=>base+encodeURIComponent(s)
+const num=n=>String(n+1).padStart(2,'0')
+const all=reports.flatMap(d=>d.cases.map(c=>({...c,day:d.date})))
+let category='全部'
+$('#library').hidden=!daily
+selected.innerHTML=reports.map(d=>'<option value="'+d.date+'">'+d.date.replaceAll('-','.')+' · '+d.cases.length+' 例</option>').join('')+(daily?'':'<option value="all">全部日期 · '+all.length+' 例</option>')
+if(daily){
+ const stamp=document.createElement('span')
+ stamp.textContent=selected.options[0].textContent
+ selected.replaceWith(stamp)
+}
+const anchor=all.find(c=>'#p'+id(c)===location.hash)
+if(anchor)selected.value=anchor.day
+$('.filters').innerHTML=['全部',...categories].map(c=>'<button type="button">'+c+'</button>').join('')
+$('.filters').onclick=e=>{if(e.target.tagName==='BUTTON'){category=e.target.textContent;reset()}}
+function reset(){
+  if(location.hash)history.replaceState(null,'',location.href.split('#')[0])
+  render()
+}
+function tile(c,i){
+  const thumb=c.cover||c.images?.[0]
+  return '<a class="tile" href="#p'+id(c)+'"><div class="photo">'+(thumb?'<img loading="lazy" src="'+file(thumb)+'" alt="">':esc(c.category))+'</div><div class="label">'+c.category+'<span class="idx">'+num(i)+'</span></div><strong title="'+esc(c.title)+'">'+esc(c.title.split(' — ')[0])+'</strong></a>'
+}
+function media(c){
+  const images=c.images?.length?c.images:(c.cover?[c.cover]:[])
+  if(!images.length)return '<figure><a class="pictures" target="_blank" rel="noopener" href="'+esc(c.url)+'">在 Behance 查看作品 ↗</a></figure>'
+  return '<figure><div class="pictures">'+images.map((name,j)=>'<button data-view="'+id(c)+'" aria-label="放大 '+esc(c.title)+' 配图 '+(j+1)+'"><img loading="lazy" width="600" src="'+file(name)+'" alt="'+esc(c.title)+' · '+(j+1)+'"></button>').join('')+'</div><figcaption><span>'+esc(c.caption||'')+'</span><button data-view="'+id(c)+'">查看大图 ⤢</button></figcaption></figure>'
+}
+function article(c,i){
+ const source='href="'+esc(c.url)+'" target="_blank" rel="noopener"'
+ return '<article id="p'+id(c)+'">'+media(c)+'<section><div class="row"><div class="label"><b>'+num(i)+'</b>'+c.category+'</div><a class="action" '+source+'>查看原作 ↗</a></div><h2 aria-label="一句话亮点 · '+esc(c.highlight)+'">'+esc(c.highlight)+'</h2><div class="meta"><a '+source+'>'+esc(c.title)+'</a><span>'+esc(c.author)+'</span><span>'+(c.published?'发布于 '+c.published:'原发布日期未标明')+'</span>'+(selected.value==='all'?'<span>收录于 '+c.day+'</span>':'')+'</div><dl>'+[['为什么好',c.why],['可复用手法',c.method],['适用场景',c.scene]].map(([label,body])=>'<dt>'+label+'</dt><dd>'+esc(body)+'</dd>').join('')+'</dl></section></article>'
+}
+let limit=20
+function render(){
+ document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===category))
+ const term=field.value.trim().toLocaleLowerCase(), day=reports.find(d=>d.date===selected.value)
+ const source=all.filter(c=>!day||day.date===c.day)
+ const found=source.filter(c=>(category==='全部'||c.category===category)&&(!term||[c.title,c.author,c.category,c.highlight,c.why,c.method,c.scene].join(' ').toLocaleLowerCase().includes(term)))
+ document.title='设计日选 · '+(day?day.date:'全部案例')+' · Behance'
+ const shown=found.slice(0,limit)
+ $('.strip').innerHTML=shown.map(tile).join('')
+ $('.strip').scrollLeft=0
+ const missing=categories.filter(cat=>!source.some(c=>c.category===cat))
+ $('.note').textContent=day&&!term&&category==='全部'?[(day.note||''),missing.length&&source.length?'本期暂无'+missing.join('、')+'类入选。':''].filter(Boolean).join(' '):'共找到 '+found.length+' 个案例'+(limit<found.length?'，已显示前 '+limit+' 个。':'。')
+ $('#details').innerHTML=shown.map(article).join('')||'<div class="empty">'+(source.length?'没有匹配案例，请尝试其他分类或关键词。':'本期暂无新增案例。')+'</div>'
+ if(found.length>limit)$('#details').insertAdjacentHTML('beforeend','<div class="empty"><button id="more">再看 '+Math.min(20,found.length-limit)+' 个案例 ↓</button></div>')
+}
+selected.onchange=field.oninput=()=>{limit=20;reset()}
+$('#details').addEventListener('load',e=>{const im=e.target;if(im.tagName==='IMG'&&im.naturalHeight>im.naturalWidth*1.4)im.classList.add('long')},true)
+$('#details').onclick=e=>{
+ if(e.target.id==='more'){const previous=limit;limit+=20;render();document.querySelectorAll('article')[previous]?.scrollIntoView();return}
+ const key=e.target.closest('[data-view]')?.dataset.view
+ if(!key)return
+ const c=all.find(item=>id(item)===key)
+ $('#viewTitle').textContent=c.title
+ $('#viewer').innerHTML=(c.images?.length?c.images:[c.cover]).map(n=>'<img alt="'+esc(c.title)+'" src="'+file(n)+'">').join('')
+ dialog.showModal();dialog.scrollTop=0
+}
+$('dialog button').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+dialog.onclose=()=>$('#viewer').replaceChildren()
+render()
+if(anchor)requestAnimationFrame(()=>$('#p'+id(anchor))?.scrollIntoView())
+</script>
+</body>
+</html>
